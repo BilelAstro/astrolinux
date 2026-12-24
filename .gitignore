@@ -1,0 +1,7 @@
+android/key.keystore
+android/keystore-password.txt
+android/build-manual/
+android/app/src/main/assets/ubuntu-base-arm64.tar.gz
+android/app/src/main/assets/proot-*
+*.apk
+*.idsig
